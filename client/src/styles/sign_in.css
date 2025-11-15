@@ -1,0 +1,14 @@
+form{
+    width: 500px;
+    background-color: white;
+    color: black;
+    border-radius: 10px;
+    display: flex !important;
+    flex-flow: column wrap;
+    gap: 20px;
+    padding-bottom: 20px;
+}
+.feild{
+    width: 90%;
+    margin: auto !important;
+}
